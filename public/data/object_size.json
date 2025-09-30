@@ -1,0 +1,317 @@
+[
+    {
+        "object": "iPhone 16",
+        "length_cm": 16.3,
+        "length_in": 6.42,
+        "note": "Height of iPhone 16 Pro Max, largest iPhone model",
+        "emoji_code": "U+1F4F1",
+        "emoji": "📱",
+        "image_source": "https://en.wikipedia.org/wiki/File:IPhone_16_Pro_Max_Vector.svg"
+    },
+    {
+        "object": "Laptop",
+        "length_cm": 35.0,
+        "length_in": 13.78,
+        "note": "Typical 15-inch laptop width",
+        "emoji_code": "U+1F4BB",
+        "emoji": "💻",
+        "image_source": "https://www.flaticon.com/free-icon/laptop_1151234"
+    },
+    {
+        "object": "Coffee Mug",
+        "length_cm": 10.0,
+        "length_in": 3.94,
+        "note": "Standard mug diameter including handle",
+        "emoji_code": "U+1F375",
+        "emoji": "☕",
+        "image_source": "https://www.flaticon.com/free-icon/coffee-cup_2935707"
+    },
+    {
+        "object": "Notebook",
+        "length_cm": 21.0,
+        "length_in": 8.27,
+        "note": "A5 notebook height",
+        "emoji_code": "U+1F4D3",
+        "emoji": "📓",
+        "image_source": "https://www.flaticon.com/free-icon/notebook_2906390"
+    },
+    {
+        "object": "Pen",
+        "length_cm": 14.0,
+        "length_in": 5.51,
+        "note": "Standard ballpoint pen length",
+        "emoji_code": "U+1F4DD",
+        "emoji": "✍️",
+        "image_source": "https://www.flaticon.com/free-icon/pen_2906391"
+    },
+    {
+        "object": "Wallet",
+        "length_cm": 11.0,
+        "length_in": 4.33,
+        "note": "Typical men’s bifold wallet length",
+        "emoji_code": "U+1F4B0",
+        "emoji": "💰",
+        "image_source": "https://www.flaticon.com/free-icon/wallet_2906392"
+    },
+    {
+        "object": "Key",
+        "length_cm": 7.0,
+        "length_in": 2.76,
+        "note": "Standard house key length",
+        "emoji_code": "U+1F511",
+        "emoji": "🔑",
+        "image_source": "https://www.flaticon.com/free-icon/key_2906393"
+    },
+    {
+        "object": "Headphones",
+        "length_cm": 15.0,
+        "length_in": 5.91,
+        "note": "Approximate length of earbuds with case",
+        "emoji_code": "U+1F3A7",
+        "emoji": "🎧",
+        "image_source": "https://www.flaticon.com/free-icon/headphones_2906394"
+    },
+    {
+        "object": "Sunglasses",
+        "length_cm": 14.5,
+        "length_in": 5.71,
+        "note": "Typical frame width",
+        "emoji_code": "U+1F576",
+        "emoji": "🕶️",
+        "image_source": "https://www.flaticon.com/free-icon/sunglasses_2906395"
+    },
+    {
+        "object": "Watch",
+        "length_cm": 4.5,
+        "length_in": 1.77,
+        "note": "Typical smartwatch face diameter",
+        "emoji_code": "U+1F550",
+        "emoji": "⌚",
+        "image_source": "https://www.flaticon.com/free-icon/watch_2906396"
+    },
+    {
+        "object": "Book",
+        "length_cm": 23.0,
+        "length_in": 9.06,
+        "note": "Standard paperback height",
+        "emoji_code": "U+1F4D6",
+        "emoji": "📖",
+        "image_source": "https://www.flaticon.com/free-icon/book_2906397"
+    },
+    {
+        "object": "Mouse (Computer)",
+        "length_cm": 12.0,
+        "length_in": 4.72,
+        "note": "Standard computer mouse length",
+        "emoji_code": "U+1F5B1",
+        "emoji": "🖱️",
+        "image_source": "https://www.flaticon.com/free-icon/mouse_2906400"
+    },
+    {
+        "object": "Light Bulb",
+        "length_cm": 11.0,
+        "length_in": 4.33,
+        "note": "Standard LED bulb height",
+        "emoji_code": "U+1F4A1",
+        "emoji": "💡",
+        "image_source": "https://www.flaticon.com/free-icon/light-bulb_2906401"
+    },
+    {
+        "object": "Toothbrush",
+        "length_cm": 19.0,
+        "length_in": 7.48,
+        "note": "Standard toothbrush length",
+        "emoji_code": "U+1F9B7",
+        "emoji": "🪥",
+        "image_source": "https://www.flaticon.com/free-icon/toothbrush_2906402"
+    },
+    {
+        "object": "Comb",
+        "length_cm": 18.0,
+        "length_in": 7.09,
+        "note": "Standard hair comb length",
+        "emoji_code": "U+1F9B8",
+        "emoji": "🪮",
+        "image_source": "https://www.flaticon.com/free-icon/comb_2906403"
+    },
+    {
+        "object": "Scissors",
+        "length_cm": 20.0,
+        "length_in": 7.87,
+        "note": "Standard household scissors length",
+        "emoji_code": "U+2702",
+        "emoji": "✂️",
+        "image_source": "https://www.flaticon.com/free-icon/scissors_2906404"
+    },
+    {
+        "object": "Tape Measure",
+        "length_cm": 7.5,
+        "length_in": 2.95,
+        "note": "Compact tape measure case diameter",
+        "emoji_code": "U+1F4CF",
+        "emoji": "📏",
+        "image_source": "https://www.flaticon.com/free-icon/tape-measure_2906405"
+    },
+    {
+        "object": "Umbrella",
+        "length_cm": 90.0,
+        "length_in": 35.43,
+        "note": "Standard umbrella length when closed",
+        "emoji_code": "U+1F302",
+        "emoji": "☂️",
+        "image_source": "https://www.flaticon.com/free-icon/umbrella_2906406"
+    },
+    {
+        "object": "Flashlight",
+        "length_cm": 15.0,
+        "length_in": 5.91,
+        "note": "Standard handheld flashlight length",
+        "emoji_code": "U+1F526",
+        "emoji": "🔦",
+        "image_source": "https://www.flaticon.com/free-icon/flashlight_2906407"
+    },
+    {
+        "object": "Camera",
+        "length_cm": 13.0,
+        "length_in": 5.12,
+        "note": "Typical compact camera width",
+        "emoji_code": "U+1F4F7",
+        "emoji": "📷",
+        "image_source": "https://www.flaticon.com/free-icon/camera_2906408"
+    },
+    {
+        "object": "Clock",
+        "length_cm": 30.0,
+        "length_in": 11.81,
+        "note": "Typical wall clock diameter",
+        "emoji_code": "U+1F551",
+        "emoji": "🕑",
+        "image_source": "https://www.flaticon.com/free-icon/clock_2906409"
+    },
+    {
+        "object": "Television",
+        "length_cm": 110.0,
+        "length_in": 43.31,
+        "note": "Typical 50-inch TV width",
+        "emoji_code": "U+1F4FA",
+        "emoji": "📺",
+        "image_source": "https://www.flaticon.com/free-icon/television_2906410"
+    },
+    {
+        "object": "Radio",
+        "length_cm": 25.0,
+        "length_in": 9.84,
+        "note": "Typical portable radio width",
+        "emoji_code": "U+1F4FB",
+        "emoji": "📻",
+        "image_source": "https://www.flaticon.com/free-icon/radio_2906411"
+    },
+    {
+        "object": "Battery",
+        "length_cm": 5.0,
+        "length_in": 1.97,
+        "note": "Standard AA battery length",
+        "emoji_code": "U+1F50B",
+        "emoji": "🔋",
+        "image_source": "https://www.flaticon.com/free-icon/battery_2906412"
+    },
+    {
+        "object": "Screwdriver",
+        "length_cm": 20.0,
+        "length_in": 7.87,
+        "note": "Standard screwdriver length",
+        "emoji_code": "U+1F527",
+        "emoji": "🔧",
+        "image_source": "https://www.flaticon.com/free-icon/screwdriver_2906413"
+    },
+    {
+        "object": "Hammer",
+        "length_cm": 30.0,
+        "length_in": 11.81,
+        "note": "Standard claw hammer length",
+        "emoji_code": "U+1F528",
+        "emoji": "🔨",
+        "image_source": "https://www.flaticon.com/free-icon/hammer_2906414"
+    },
+    {
+        "object": "Pencil",
+        "length_cm": 19.0,
+        "length_in": 7.48,
+        "note": "Standard pencil length",
+        "emoji_code": "U+270F",
+        "emoji": "✏️",
+        "image_source": "https://www.flaticon.com/free-icon/pencil_2906415"
+    },
+    {
+        "object": "Ruler",
+        "length_cm": 30.0,
+        "length_in": 11.81,
+        "note": "Standard 12-inch ruler length",
+        "emoji_code": "U+1F4CF",
+        "emoji": "📏",
+        "image_source": "https://www.flaticon.com/free-icon/ruler_2906416"
+    },
+    {
+        "object": "Backpack",
+        "length_cm": 45.0,
+        "length_in": 17.72,
+        "note": "Typical backpack height",
+        "emoji_code": "U+1F392",
+        "emoji": "🎒",
+        "image_source": "https://www.flaticon.com/free-icon/backpack_2906417"
+    },
+    {
+        "object": "Water Bottle",
+        "length_cm": 25.0,
+        "length_in": 9.84,
+        "note": "Standard reusable water bottle height",
+        "emoji_code": "U+1F6DF",
+        "emoji": "🧴",
+        "image_source": "https://www.flaticon.com/free-icon/water-bottle_2906418"
+    },
+    {
+        "object": "Glasses",
+        "length_cm": 14.0,
+        "length_in": 5.51,
+        "note": "Typical eyeglasses frame width",
+        "emoji_code": "U+1F453",
+        "emoji": "👓",
+        "image_source": "https://www.flaticon.com/free-icon/glasses_2906419"
+    },
+    {
+        "object": "Charger",
+        "length_cm": 5.0,
+        "length_in": 1.97,
+        "note": "Typical USB charger plug length",
+        "emoji_code": "U+1F50C",
+        "emoji": "🔌",
+        "image_source": "https://www.flaticon.com/free-icon/charger_2906422"
+    },
+    {
+        "object": "Desk Lamp",
+        "length_cm": 30.0,
+        "length_in": 11.81,
+        "note": "Typical desk lamp base diameter",
+        "emoji_code": "U+1F4A1",
+        "emoji": "💡",
+        "image_source": "https://www.flaticon.com/free-icon/desk-lamp_2906424"
+    },
+    {
+        "object": "Paper Clip",
+        "length_cm": 3.0,
+        "length_in": 1.18,
+        "note": "Standard paper clip length",
+        "emoji_code": "U+1F4CE",
+        "emoji": "📎",
+        "image_source": "https://www.flaticon.com/free-icon/paper-clip_2906425"
+    },
+    {
+        "object": "Sticky Note",
+        "length_cm": 7.6,
+        "length_in": 3.0,
+        "note": "Standard 3x3 inch sticky note",
+        "emoji_code": "U+1F4DD",
+        "emoji": "📝",
+        "image_source": "https://www.flaticon.com/free-icon/sticky-note_2906426"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {"animal": "Argentine Lake Duck", "penis_length_cm": 42.5, "penis_length_in": 16.73, "note": "Average ~42.5cm, corkscrew-shaped, largest relative to body size among vertebrates", "emoji_code": null, "emoji": null},
+    {"animal": "Mallard Duck", "penis_length_cm": 20, "penis_length_in": 7.87, "note": "Estimated, smaller than Argentine lake duck", "emoji_code": "U+1F986", "emoji": "🦆"},
+    {"animal": "Muscovy Duck", "penis_length_cm": 25, "penis_length_in": 9.84, "note": "Estimated, similar to mallard", "emoji_code": "U+1F986", "emoji": "🦆"},
+    {"animal": "Rhea", "penis_length_cm": 30, "penis_length_in": 11.81, "note": "Estimated, similar to ostrich", "emoji_code": null, "emoji": null},
+    {"animal": "Kiwi", "penis_length_cm": 10, "penis_length_in": 3.94, "note": "Estimated, small due to body size", "emoji_code": "U+1F9A2", "emoji": "🦢"},
+    {"animal": "Mute Swan", "penis_length_cm": 25, "penis_length_in": 9.84, "note": "Estimated, based on anseriform anatomy", "emoji_code": "U+1F9A2", "emoji": "🦢"},
+    {"animal": "Canada Goose", "penis_length_cm": 20, "penis_length_in": 7.87, "note": "Estimated, similar to swan", "emoji_code": "U+1F9A2", "emoji": "🦢"},
+    {"animal": "Racey’s Pipistrelle Bat", "penis_length_cm": 1.07, "penis_length_in": 0.42, "note": "Average ~9.6-11.8mm, baculum-supported", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Greater Short-nosed Fruit Bat", "penis_length_cm": 1.2, "penis_length_in": 0.47, "note": "Estimated, similar to pipistrelle", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Kitti’s Hog-nosed Bat", "penis_length_cm": 0.5, "penis_length_in": 0.20, "note": "Estimated, smallest bat", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Mexican Free-tailed Bat", "penis_length_cm": 1.0, "penis_length_in": 0.39, "note": "Estimated, based on bat anatomy", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Little Brown Bat", "penis_length_cm": 0.9, "penis_length_in": 0.35, "note": "Estimated, small bat", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Big Brown Bat", "penis_length_cm": 1.1, "penis_length_in": 0.43, "note": "Estimated, slightly larger than little brown bat", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Townsend’s Big-eared Bat", "penis_length_cm": 1.0, "penis_length_in": 0.39, "note": "Estimated, based on bat anatomy", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Vampire Bat", "penis_length_cm": 0.8, "penis_length_in": 0.31, "note": "Estimated, small bat", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Flying Fox", "penis_length_cm": 1.5, "penis_length_in": 0.59, "note": "Estimated, larger fruit bat", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Egyptian Fruit Bat", "penis_length_cm": 1.3, "penis_length_in": 0.51, "note": "Estimated, similar to flying fox", "emoji_code": "U+1F987", "emoji": "🦇"},
+    {"animal": "Horseshoe Bat", "penis_length_cm": 1.0, "penis_length_in": 0.39, "note": "Estimated, based on bat anatomy", "emoji_code": "U+1F987", "emoji": "🦇"}
+]

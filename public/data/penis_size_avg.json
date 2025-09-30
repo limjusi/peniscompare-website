@@ -1,0 +1,42 @@
+[
+    {
+        "region": "Global",
+        "penis_length_cm": 13.93,
+        "penis_length_in": 5.48,
+        "note": "Worldwide average erect penis length based on meta-analysis of 55,761 men from 1942-2021"
+    },
+    {
+        "region": "Africa",
+        "penis_length_cm": 15.7,
+        "penis_length_in": 6.18,
+        "note": "Highest continental average, with countries like Sudan (17.95 cm) and DRC (17.93 cm) leading"
+    },
+    {
+        "region": "South America",
+        "penis_length_cm": 15.53,
+        "penis_length_in": 6.11,
+        "note": "Second highest average, led by Ecuador (17.61 cm) and Colombia (16.75 cm)"
+    },
+    {
+        "region": "Europe",
+        "penis_length_cm": 14.28,
+        "penis_length_in": 5.62,
+        "note": "Intermediate range, with Netherlands (15.87 cm) and France (15.74 cm) at the higher end"
+    },
+    {
+        "region": "North America",
+        "penis_length_cm": 14.15,
+        "penis_length_in": 5.57,
+        "note": "Includes USA (13.58 cm) and Canada (13.92 cm), close to global average"
+    },
+    {
+        "region": "Asia",
+        "penis_length_cm": 11.51,
+        "penis_length_in": 4.53,
+        "note": "Lowest continental average, with countries like Thailand (9.43 cm) and Cambodia (9.84 cm)"
+    },
+    {
+        "region": "Australia",
+        "penis_length_cm": 14.46,
+        "penis_length_in": 5.69,
+        "note": "Comparable to Europe and North America, based on limited regional data"

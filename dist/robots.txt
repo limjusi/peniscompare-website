@@ -1,0 +1,19 @@
+# Penis Size Comparison Tool - Robots.txt
+# https://peniscomparison.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Allow all search engines to crawl the site
+Allow: /data/
+Allow: /images/
+
+# Disallow any admin or private areas (if they exist in the future)
+Disallow: /admin/
+Disallow: /api/private/
+
+# Sitemap location
+Sitemap: https://peniscomparison.com/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1
